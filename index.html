@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendario de Tareas</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+<h1>📅 Calendario de Tareas</h1>
+<p>Registra y organiza tus actividades en un solo lugar. Agrega tareas, indica la fecha y consulta tus pendientes académicos y personales.</p>
+<a class="btn" href="#funciones">Ver qué hace la app</a>
+<p style="font-size:14px">Edad mínima: 13 años | No pedimos ubicación, contactos ni datos financieros</p>
+</header>
+
+<section id="funciones">
+<h2>¿Qué puedes hacer?</h2>
+<div class="grid">
+<div class="card"><h3>📝 Crear tareas</h3><p>Crea, edita y consulta notas y tareas con su fecha.</p></div>
+<div class="card"><h3>🗓️ Calendario</h3><p>Ve tus pendientes por día, semana y mes.</p></div>
+<div class="card"><h3>⏰ Recordatorios</h3><p>Recibe avisos a la hora que tú elijas.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Qué hacemos con sus datos</h2>
+<p>Para que la app funcione pedimos: <b>nombre, correo, contraseña, tareas, fechas y recordatorios.</b> No pedimos ubicación, contactos ni datos financieros.</p>
+<p>Usamos tus datos solo para: crear tu cuenta, guardar tus tareas, enviar recordatorios y corregir errores. <b>No vendemos tus datos ni los usamos para publicidad.</b></p>
+<p>Detalle en <a href="privacidad.html">Política de Privacidad</a> y <a href="terminos.html">Términos y Condiciones</a>.</p>
+</section>
+
+<section>
+<h2>Permisos que usa la app</h2>
+<ul>
+<li><b>Internet:</b> Sincronizar y servicios online</li>
+<li><b>Notificaciones:</b> Avisarte de tus recordatorios</li>
+<li><b>Alarmas exactas:</b> Que el recordatorio suene a la hora exacta</li>
+<li><b>Imágenes (opcional):</b> Solo si decides adjuntar una imagen a tu nota</li>
+<li><b>Inicio del dispositivo:</b> Restaurar recordatorios tras reiniciar</li>
+</ul>
+</section>
+
+<section id="lista-espera">
+<h2>Lista de espera</h2>
+<p>Dejanos tu correo y te avisamos cuando la app esté disponible.</p>
+<form onsubmit="return validarListaEspera()">
+<input type="email" id="correo-lista" placeholder="Tu correo electrónico" required>
+<label style="font-size:16px;display:block;margin:15px 0">
+<input type="checkbox" id="acepto-lista" style="width:auto"> Acepto la <a href="privacidad.html">Política de Privacidad</a> y los <a href="terminos.html">Términos y Condiciones</a>.
+</label>
+<button class="btn2" id="btn-lista" type="submit">Quiero que me avisen</button>
+</form>
+</section>
+
+<footer>
+<a href="privacidad.html">Política de privacidad</a> |
+<a href="terminos.html">Términos y condiciones</a> |
+<a href="cookies.html">Política de cookies</a> |
+<a href="eliminar-cuenta.html">Eliminar cuenta</a> |
+<a href="#" onclick="abrirPreferencias();return false;">Preferencias de cookies</a>
+<p>© 2026 Calendario de Tareas - CEUTEC San Pedro Sula | Contacto: calendariodetareas.sps@gmail.com</p>
+</footer>
+
+<div id="banner">
+Usamos cookies técnicas para que esta página funcione. Ver <a href="cookies.html" style="color:#8ab4f8">Política de cookies</a>
+<button onclick="guardarConsentimiento(true,true)">Aceptar todas</button>
+<button class="rechazar" onclick="guardarConsentimiento(false,false)">Rechazar</button>
+<button onclick="abrirPreferencias()">Configurar</button>
+</div>
+
+<div id="modal-cookies"><div>
+<h2>Preferencias de cookies</h2>
+<p><b>Necesarias:</b> Siempre activas, para que la página funcione.</p>
+<label><input type="checkbox" id="check-analitica" style="width:auto"> Analítica (demo) - crea demo_analitica_id</label><br><br>
+<label><input type="checkbox" id="check-publicidad" style="width:auto"> Publicidad (demo) - crea demo_publicidad_id</label><br><br>
+<button class="btn2" onclick="guardarPreferencias()">Guardar mis preferencias</button>
+</div></div>
+
+<script src="js/consentimiento.js"></script>
+<script src="js/analitica-demo.js"></script>
+<script src="js/publicidad-demo.js"></script>
+<script src="js/lista-espera.js"></script>
+</body>
+</html>
