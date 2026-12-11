@@ -1,97 +1,87 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calendario de Tareas - Organiza tus actividades</title>
-  <link rel="stylesheet" href="css/estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendario de Tareas</title>
+<link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<header class="hero">
-  <h1>🗓️ Calendario de Tareas</h1>
-  <p class="subtitulo">Registra y organiza tus actividades en un solo lugar. Agrega tareas, indica la fecha y consulta tus pendientes académicos y personales.</p>
-  <a href="#funciones" class="btn-blanco">Ver qué hace la app</a>
-  <p class="mini">Edad mínima: 13 años | No pedimos ubicación, contactos ni datos financieros</p>
+<header>
+<h1>📅 Calendario de Tareas</h1>
+<p>Registra y organiza tus actividades en un solo lugar. Agrega tareas, indica la fecha y consulta tus pendientes académicos y personales.</p>
+<a class="btn" href="#funciones">Ver qué hace la app</a>
+<p style="font-size:14px">Edad mínima: 13 años | No pedimos ubicación, contactos ni datos financieros</p>
 </header>
 
-<section class="tarjeta">
-  <h2>¿Qué es Calendario de Tareas?</h2>
-  <p>La aplicación se llama “Calendario de Tareas” y busca facilitar la organización de las actividades personales y académicas. Por medio de ella, los usuarios podrán registrar sus tareas, agregar las fechas correspondientes y consultar sus pendientes desde un mismo lugar.</p>
-  <p>Está dirigida al público en general, especialmente a estudiantes y personas que necesitan llevar un mejor control de sus actividades diarias.</p>
-  <p><b>Edad mínima propuesta:</b> 13 años.</p>
+<section id="funciones">
+<h2>¿Qué puedes hacer?</h2>
+<div class="grid">
+<div class="card"><h3>📝 Crear tareas</h3><p>Crea, edita y consulta notas y tareas con su fecha.</p></div>
+<div class="card"><h3>🗓️ Calendario</h3><p>Ve tus pendientes por día, semana y mes.</p></div>
+<div class="card"><h3>⏰ Recordatorios</h3><p>Recibe avisos a la hora que tú elijas.</p></div>
+</div>
 </section>
 
-<section class="tarjeta" id="funciones">
-  <h2>¿Qué puedes hacer?</h2>
-  <div class="columnas">
-    <div class="caja">
-      <h3>📝 Crear tareas</h3>
-      <p>Crea, edita y consulta notas y tareas con su fecha.</p>
-    </div>
-    <div class="caja">
-      <h3>🗓️ Calendario</h3>
-      <p>Ve tus pendientes por día, semana y mes.</p>
-    </div>
-    <div class="caja">
-      <h3>⏰ Recordatorios</h3>
-      <p>Recibe avisos a la hora que tú elijas.</p>
-    </div>
-  </div>
-  <ul>
-    <li><b>Crear tu cuenta</b> con tu nombre, correo electrónico y contraseña.</li>
-    <li><b>Registrar tus tareas</b> y actividades.</li>
-    <li><b>Asignar fechas</b> a cada pendiente.</li>
-    <li><b>Consultar tus pendientes</b> organizados por cuenta, sin mezclarlos con los de otros usuarios.</li>
-    <li><b>Eliminar tu cuenta</b> y tus tareas asociadas cuando lo decidas.</li>
-  </ul>
+<section>
+<h2>Qué hacemos con sus datos</h2>
+<p>Para que la app funcione pedimos: <b>nombre, correo electrónico, contraseña, fecha de creación de la cuenta, tareas y fechas asignadas a las tareas.</b> No pedimos ubicación, contactos ni datos financieros.</p>
+<p>Usamos tus datos solo para: crear y gestionar tu cuenta, permitir el inicio de sesión, registrar tus actividades y mantener organizadas tus tareas. <b>No vendemos tus datos ni los usamos para publicidad.</b></p>
+<p>Las cuentas se gestionan mediante <b>Firebase Authentication</b> y las tareas se almacenan en <b>Cloud Firestore</b>. La información se organiza de acuerdo con la cuenta correspondiente. La aplicación fue desarrollada con <b>Flutter</b>.</p>
+<p>Detalle en <a href="privacidad.html">Política de Privacidad</a> y <a href="terminos.html">Términos y Condiciones</a>.</p>
 </section>
 
-<section class="tarjeta">
-  <h2>¿Qué datos utiliza?</h2>
-  <p>Para utilizar la aplicación, el usuario debe crear una cuenta proporcionando su nombre, correo electrónico y contraseña. La fecha de creación de la cuenta queda registrada como parte de la información del registro. De igual manera, se guardan las tareas y las fechas que registra para que pueda consultarlas posteriormente.</p>
-  <p>La aplicación <b>no</b> necesita acceder a información como ubicación, contactos o datos financieros, ya que estos no forman parte de sus funciones.</p>
-  <p>Los datos <b>no se venden a terceros</b>.</p>
+<section>
+<h2>Permisos que usa la app</h2>
+<p>Calendario de Tareas utiliza permisos relacionados con la conexión a Internet y las funciones de recordatorios, según las características habilitadas en la aplicación. El usuario podrá revisar y modificar los permisos desde los ajustes de su dispositivo.</p>
+<ul>
+<li><b>INTERNET:</b> Necesario para los servicios en línea.</li>
+<li><b>POST_NOTIFICATIONS:</b> Para mostrar notificaciones, según las funciones utilizadas.</li>
+<li><b>SCHEDULE_EXACT_ALARM:</b> Permite programar alarmas a una hora específica. Solo si se utilizan alarmas exactas.</li>
+<li><b>RECEIVE_BOOT_COMPLETED:</b> Para restaurar recordatorios después de reiniciar el dispositivo. Solo si la función lo requiere.</li>
+<li><b>VIBRATE:</b> Solo si se utilizan alertas con vibración. Opcional, según la configuración de alertas.</li>
+</ul>
 </section>
 
-<section class="tarjeta">
-  <h2>Qué hacemos con sus datos</h2>
-  <p>Para que la app funcione pedimos: <b>nombre, correo, contraseña, tareas, fechas y recordatorios.</b> No pedimos ubicación, contactos ni datos financieros.</p>
-  <p>Usamos tus datos solo para: crear tu cuenta, guardar tus tareas, enviar recordatorios y corregir errores. <b>No vendemos tus datos ni los usamos para publicidad.</b></p>
-  <p>Las cuentas se gestionan con <b>Firebase Authentication</b> y las tareas se guardan en <b>Cloud Firestore</b>. La fecha de creación de la cuenta queda registrada como parte de tu registro.</p>
-</section>
-
-<section class="tarjeta">
-  <h2>¿Cómo funciona por dentro?</h2>
-  <ul>
-    <li><b>Firebase Authentication:</b> gestiona el registro, inicio de sesión y eliminación de cuentas.</li>
-    <li><b>Cloud Firestore:</b> almacena las tareas y actividades registradas por los usuarios.</li>
-    <li><b>Firebase Core:</b> permite conectar la aplicación con los servicios de Firebase.</li>
-  </ul>
-  <p>La aplicación fue desarrollada con Flutter.</p>
-</section>
-
-<section class="tarjeta">
-  <h2>Permisos de Android</h2>
-  <p>Calendario de Tareas utiliza permisos relacionados con la conexión a Internet y las funciones de recordatorios, según las características habilitadas.</p>
-  <ul>
-    <li><b>INTERNET:</b> Necesario para los servicios en línea.</li>
-    <li><b>POST_NOTIFICATIONS:</b> Para mostrar notificaciones, según las funciones utilizadas.</li>
-    <li><b>SCHEDULE_EXACT_ALARM:</b> Permite programar alarmas a una hora específica, solo si se utilizan alarmas exactas.</li>
-    <li><b>RECEIVE_BOOT_COMPLETED:</b> Solo si se restauran recordatorios después de reiniciar el dispositivo.</li>
-    <li><b>VIBRATE:</b> Opcional, según la configuración de alertas.</li>
-  </ul>
-  <p>El usuario podrá revisar y modificar los permisos desde los ajustes de su dispositivo.</p>
-</section>
-
-<section class="tarjeta" id="descargar">
-  <h2>Descargar</h2>
-  <p>Próximamente disponible en Google Play.</p>
-  <p><b>Responsable:</b> Erick Sebastián Escobar Rodas - Honduras</p>
-  <p><b>Correo:</b> erickescobarjr2003@gamail.com</p>
+<section id="lista-espera">
+<h2>Lista de espera</h2>
+<p>Dejanos tu correo y te avisamos cuando la app esté disponible.</p>
+<form onsubmit="return validarListaEspera()">
+<input type="email" id="correo-lista" placeholder="Tu correo electrónico" required>
+<label style="font-size:16px;display:block;margin:15px 0">
+<input type="checkbox" id="acepto-lista" style="width:auto"> Acepto la <a href="privacidad.html">Política de Privacidad</a> y los <a href="terminos.html">Términos y Condiciones</a>.
+</label>
+<button class="btn2" id="btn-lista" type="submit">Quiero que me avisen</button>
+</form>
 </section>
 
 <footer>
-  <p><a href="privacidad.html">Política de Privacidad</a> | <a href="terminos.html">Términos y Condiciones</a> | <a href="cookies.html">Política de Cookies</a> | <a href="#" id="preferencias-cookies">Preferencias de cookies</a></p>
-  <p>© 2026 Calendario de Tareas. Proyecto - Ética Informática. Erick Sebastián Escobar Rodas (62211615) - Angie Gabriela Vega Quintanilla (62241566)</p>
+<a href="privacidad.html">Política de privacidad</a> |
+<a href="terminos.html">Términos y condiciones</a> |
+<a href="cookies.html">Política de cookies</a> |
+<a href="eliminar-cuenta.html">Eliminar cuenta</a> |
+<a href="#" onclick="abrirPreferencias();return false;">Preferencias de cookies</a>
+<p>© 2026 Calendario de Tareas - CEUTEC San Pedro Sula | Responsable: Erick Sebastián Escobar Rodas - Honduras | Contacto: erickescobarjr2003@gamail.com</p>
 </footer>
+
+<div id="banner">
+Usamos cookies técnicas para que esta página funcione. Ver <a href="cookies.html" style="color:#8ab4f8">Política de cookies</a>
+<button onclick="guardarConsentimiento(true,true)">Aceptar todas</button>
+<button class="rechazar" onclick="guardarConsentimiento(false,false)">Rechazar</button>
+<button onclick="abrirPreferencias()">Configurar</button>
+</div>
+
+<div id="modal-cookies"><div>
+<h2>Preferencias de cookies</h2>
+<p><b>Necesarias:</b> Siempre activas, para recordar tu decisión sobre cookies y que la página funcione.</p>
+<label><input type="checkbox" id="check-analitica" style="width:auto"> Analítica (demo) - Solo se crea si aceptás Analítica. Sirve para contar visitas de prueba. Solo se incluirá si está implementada y con tu consentimiento.</label><br><br>
+<label><input type="checkbox" id="check-publicidad" style="width:auto"> Publicidad (demo) - Solo se crea si aceptás Publicidad. No es publicidad real. No se declarará como utilizada si no está integrada en la página.</label><br><br>
+<button class="btn2" onclick="guardarPreferencias()">Guardar mis preferencias</button>
+</div></div>
+
+<script src="js/consentimiento.js"></script>
+<script src="js/analitica-demo.js"></script>
+<script src="js/publicidad-demo.js"></script>
+<script src="js/lista-espera.js"></script>
 </body>
 </html>
