@@ -6,21 +6,36 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<header>
-  <h1>Calendario de Tareas</h1>
-  <p>Organiza tus actividades personales y académicas en un mismo lugar.</p>
-  <a href="#descargar">Descargar en Google Play</a>
+<header class="hero">
+  <h1>🗓️ Calendario de Tareas</h1>
+  <p class="subtitulo">Registra y organiza tus actividades en un solo lugar. Agrega tareas, indica la fecha y consulta tus pendientes académicos y personales.</p>
+  <a href="#funciones" class="btn-blanco">Ver qué hace la app</a>
+  <p class="mini">Edad mínima: 13 años | No pedimos ubicación, contactos ni datos financieros</p>
 </header>
 
-<section>
+<section class="tarjeta">
   <h2>¿Qué es Calendario de Tareas?</h2>
   <p>La aplicación se llama “Calendario de Tareas” y busca facilitar la organización de las actividades personales y académicas. Por medio de ella, los usuarios podrán registrar sus tareas, agregar las fechas correspondientes y consultar sus pendientes desde un mismo lugar.</p>
   <p>Está dirigida al público en general, especialmente a estudiantes y personas que necesitan llevar un mejor control de sus actividades diarias.</p>
   <p><b>Edad mínima propuesta:</b> 13 años.</p>
 </section>
 
-<section>
+<section class="tarjeta" id="funciones">
   <h2>¿Qué puedes hacer?</h2>
+  <div class="columnas">
+    <div class="caja">
+      <h3>📝 Crear tareas</h3>
+      <p>Crea, edita y consulta notas y tareas con su fecha.</p>
+    </div>
+    <div class="caja">
+      <h3>🗓️ Calendario</h3>
+      <p>Ve tus pendientes por día, semana y mes.</p>
+    </div>
+    <div class="caja">
+      <h3>⏰ Recordatorios</h3>
+      <p>Recibe avisos a la hora que tú elijas.</p>
+    </div>
+  </div>
   <ul>
     <li><b>Crear tu cuenta</b> con tu nombre, correo electrónico y contraseña.</li>
     <li><b>Registrar tus tareas</b> y actividades.</li>
@@ -30,14 +45,21 @@
   </ul>
 </section>
 
-<section>
+<section class="tarjeta">
   <h2>¿Qué datos utiliza?</h2>
   <p>Para utilizar la aplicación, el usuario debe crear una cuenta proporcionando su nombre, correo electrónico y contraseña. La fecha de creación de la cuenta queda registrada como parte de la información del registro. De igual manera, se guardan las tareas y las fechas que registra para que pueda consultarlas posteriormente.</p>
   <p>La aplicación <b>no</b> necesita acceder a información como ubicación, contactos o datos financieros, ya que estos no forman parte de sus funciones.</p>
   <p>Los datos <b>no se venden a terceros</b>.</p>
 </section>
 
-<section>
+<section class="tarjeta">
+  <h2>Qué hacemos con sus datos</h2>
+  <p>Para que la app funcione pedimos: <b>nombre, correo, contraseña, tareas, fechas y recordatorios.</b> No pedimos ubicación, contactos ni datos financieros.</p>
+  <p>Usamos tus datos solo para: crear tu cuenta, guardar tus tareas, enviar recordatorios y corregir errores. <b>No vendemos tus datos ni los usamos para publicidad.</b></p>
+  <p>Las cuentas se gestionan con <b>Firebase Authentication</b> y las tareas se guardan en <b>Cloud Firestore</b>. La fecha de creación de la cuenta queda registrada como parte de tu registro.</p>
+</section>
+
+<section class="tarjeta">
   <h2>¿Cómo funciona por dentro?</h2>
   <ul>
     <li><b>Firebase Authentication:</b> gestiona el registro, inicio de sesión y eliminación de cuentas.</li>
@@ -47,7 +69,7 @@
   <p>La aplicación fue desarrollada con Flutter.</p>
 </section>
 
-<section>
+<section class="tarjeta">
   <h2>Permisos de Android</h2>
   <p>Calendario de Tareas utiliza permisos relacionados con la conexión a Internet y las funciones de recordatorios, según las características habilitadas.</p>
   <ul>
@@ -60,7 +82,7 @@
   <p>El usuario podrá revisar y modificar los permisos desde los ajustes de su dispositivo.</p>
 </section>
 
-<section id="descargar">
+<section class="tarjeta" id="descargar">
   <h2>Descargar</h2>
   <p>Próximamente disponible en Google Play.</p>
   <p><b>Responsable:</b> Erick Sebastián Escobar Rodas - Honduras</p>
@@ -69,7 +91,7 @@
 
 <footer>
   <p><a href="privacidad.html">Política de Privacidad</a> | <a href="terminos.html">Términos y Condiciones</a> | <a href="cookies.html">Política de Cookies</a> | <a href="#" id="preferencias-cookies">Preferencias de cookies</a></p>
-  <p>© 2026 Calendario de Tareas. Proyecto contactanos: erickescobarjr2003@gmail.com)</p>
+  <p>© 2026 Calendario de Tareas. Proyecto - Ética Informática. Erick Sebastián Escobar Rodas (62211615) - Angie Gabriela Vega Quintanilla (62241566)</p>
 </footer>
 </body>
 </html>
